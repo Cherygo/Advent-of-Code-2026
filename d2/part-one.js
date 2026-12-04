@@ -9,12 +9,12 @@ const input = readFileSync('input.txt', 'utf-8').trim();
 // if not, we reset the word, and add the needed amount to distance travelled.
 // If yes - add the difference in length between letter 2 and letter 1
 
-function totalDistanceTravelled(instructions) {
+function totalDistanceTravelled(input) {
     const sequence = 'roygbv';
     let distance = 0;
     let curPos = 0;
 
-    for (const letter of instructions) {
+    for (const letter of input) {
         const nextPos = sequence.indexOf(letter);
         let steps = nextPos - curPos;
 
